@@ -19,4 +19,4 @@ export const CONTACT = {
 //
 // Dacă se golește, formularul rămâne funcțional, dar trimite comanda pe
 // WhatsApp în loc de email.
-export const FORM_ACCESS_KEY = "749d5121-5766-4e4a-9cdc-77da063fcd84";
+export const FORM_ACCESS_KEY = "0e0a8a74-af90-4888-a42c-f11db01b16bf";
