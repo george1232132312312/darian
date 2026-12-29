@@ -228,8 +228,11 @@ export default function OrderForm({
             <option value="" disabled>
               Alege o variantă
             </option>
-            <option value="Livrare în București (gratuită)">
-              Livrare în București — gratuită
+            <option value="Livrare în sectorul 5 sau 6 (gratuită)">
+              Livrare în sectorul 5 sau 6 — gratuită
+            </option>
+            <option value="Livrare în alt sector (cost de stabilit)">
+              Livrare în alt sector — îți spunem costul
             </option>
             <option value="Ridicare personală">Ridicare personală</option>
           </select>

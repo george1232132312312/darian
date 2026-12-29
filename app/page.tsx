@@ -162,8 +162,8 @@ const STEPS = [
 
 const DELIVERY = [
   {
-    title: "Livrare gratuită",
-    text: "Îți aducem comanda la adresă, oriunde în București, fără cost suplimentar.",
+    title: "Livrare la adresă",
+    text: "Gratuită în sectoarele 5 și 6. Pentru celelalte sectoare, îți spunem costul înainte să confirmi comanda.",
   },
   {
     title: "Ridicare personală",
