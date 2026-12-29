@@ -18,8 +18,18 @@ const LABELS: Record<string, string> = {
   produs: "Box",
   cantitate: "Câte boxuri",
   data: "Data dorită",
+  primire: "Livrare sau ridicare",
+  adresa: "Adresa",
   detalii: "Informații adiționale",
 };
+
+// Prima dată care se poate alege: peste 2 zile, în ora locală a clientului.
+function earliestDate() {
+  const d = new Date();
+  d.setDate(d.getDate() + 2);
+  const pad = (n: number) => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+}
 
 function summary(data: Record<string, string>) {
   const lines = ["Comandă fíori.", ""];
@@ -155,8 +165,14 @@ export default function OrderForm({
             id="data"
             name="data"
             type="date"
+            onFocus={(e) => {
+              e.currentTarget.min = earliestDate();
+            }}
             className={`mt-2 ${FIELD}`}
           />
+          <p className="mt-2 text-xs font-light text-ink/70">
+            Cu cel puțin 2 zile înainte.
+          </p>
         </div>
 
         <div>
@@ -194,6 +210,40 @@ export default function OrderForm({
             type="number"
             min="1"
             defaultValue="1"
+            className={`mt-2 ${FIELD}`}
+          />
+        </div>
+
+        <div>
+          <label className={LABEL} htmlFor="primire">
+            Cum primești comanda? *
+          </label>
+          <select
+            id="primire"
+            name="primire"
+            required
+            defaultValue=""
+            className={`mt-2 ${FIELD}`}
+          >
+            <option value="" disabled>
+              Alege o variantă
+            </option>
+            <option value="Livrare în București (gratuită)">
+              Livrare în București — gratuită
+            </option>
+            <option value="Ridicare personală">Ridicare personală</option>
+          </select>
+        </div>
+
+        <div>
+          <label className={LABEL} htmlFor="adresa">
+            Adresa de livrare
+          </label>
+          <input
+            id="adresa"
+            name="adresa"
+            autoComplete="street-address"
+            placeholder="Strada, numărul, sectorul"
             className={`mt-2 ${FIELD}`}
           />
         </div>

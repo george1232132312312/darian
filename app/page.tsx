@@ -7,6 +7,7 @@ const NAV = [
   { href: "#galerie", label: "Galerie" },
   { href: "#despre", label: "Despre" },
   { href: "#meniu", label: "Meniu" },
+  { href: "#livrare", label: "Livrare" },
   { href: "#comanda", label: "Comandă" },
   { href: "#contact", label: "Contact" },
 ];
@@ -156,6 +157,25 @@ const STEPS = [
     nr: "03",
     title: "Te bucuri de ele",
     text: "Pregătim totul proaspăt, cu grijă la fiecare detaliu, gata pentru momentul tău dulce.",
+  },
+];
+
+const DELIVERY = [
+  {
+    title: "Livrare gratuită",
+    text: "Îți aducem comanda la adresă, oriunde în București, fără cost suplimentar.",
+  },
+  {
+    title: "Ridicare personală",
+    text: "Preferi să o iei tu? Stabilim împreună locul și ora când confirmăm comanda.",
+  },
+  {
+    title: "Când comanzi",
+    text: "Cu cel puțin 2 zile înainte. Pentru petreceri sau mai mult de 3 boxuri, scrie-ne cu 5 zile înainte.",
+  },
+  {
+    title: "Cum plătești",
+    text: "Numerar la primire sau prin transfer bancar, după ce îți confirmăm comanda.",
   },
 ];
 
@@ -625,6 +645,30 @@ export default function Home() {
               </a>
               .
             </p>
+          </div>
+        </section>
+
+        {/* Livrare și plată */}
+        <section id="livrare" className="bg-navy py-20">
+          <div className="mx-auto w-full max-w-5xl px-6">
+            <p className="text-xs font-medium uppercase tracking-[0.4em] text-gold">
+              livrare și plată
+            </p>
+            <h2 className="mt-3 text-3xl font-semibold text-blush sm:text-4xl">
+              Cum ajung dulciurile la tine
+            </h2>
+            <div className="mt-10 grid gap-6 sm:grid-cols-2">
+              {DELIVERY.map((d) => (
+                <div key={d.title} className="rounded-3xl bg-cream p-6">
+                  <h3 className="text-lg font-semibold text-navy-deep">
+                    {d.title}
+                  </h3>
+                  <p className="mt-2 text-sm font-light leading-relaxed text-ink/80">
+                    {d.text}
+                  </p>
+                </div>
+              ))}
+            </div>
           </div>
         </section>
 
