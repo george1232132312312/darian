@@ -145,7 +145,7 @@ const STEPS = [
   {
     nr: "01",
     title: "Alegi ce-ți dorești",
-    text: "Alegi boxul — de 4, 6, 12 cookies sau cel mixt — și aromele din el.",
+    text: "Alegi boxul — de cookies, de brownies sau cel mixt — și aromele din el.",
   },
   {
     nr: "02",

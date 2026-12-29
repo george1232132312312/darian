@@ -201,8 +201,8 @@ export default function OrderForm({
         <div className="sm:col-span-2">
           <p className={LABEL}>Ce arome vrei în box?</p>
           <p className="mt-1 text-xs font-light text-ink/70">
-            Bifează ce îți place — brownies și marshmallows intră doar în boxul
-            mixt. Câte bucăți din fiecare, ne scrii mai jos, la detalii.
+            Bifează aromele potrivite boxului ales — marshmallows sunt doar în
+            boxul mixt. Câte bucăți din fiecare, ne scrii mai jos, la detalii.
           </p>
           <div className="mt-3 grid gap-3 sm:grid-cols-3">
             {flavours.map((g) => (

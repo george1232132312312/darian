@@ -4,14 +4,14 @@ export const SITE_URL = "https://fiorisweets.ro";
 export const CONTACT = {
   email: "fiorisweets1@gmail.com",
   // ex. "0712 345 678"
-  phone: "0732 535 633",
+  phone: "0720 983 035",
   // doar cifre, cu prefixul țării, fără + — ex. "40712345678"
-  whatsapp: "40732535633",
+  whatsapp: "40720983035",
   // link complet — ex. "https://www.instagram.com/fiorisweets"
   instagram: "",
   facebook: "",
   // ex. "București"
-  city: "",
+  city: "București",
 };
 
 // Cheia care face ca formularul de comandă să trimită emailuri, obținută de
